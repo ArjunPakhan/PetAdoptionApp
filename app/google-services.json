@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "423712332621",
+    "firebase_url": "https://petadoptionapp-b0189-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "petadoptionapp-b0189",
+    "storage_bucket": "petadoptionapp-b0189.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:423712332621:android:68233bf3286d81c8247504",
+        "android_client_info": {
+          "package_name": "com.example.petadoptionapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWTWLOa4Xb-ESBZJjjF99FdTEMh4CkGWg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
